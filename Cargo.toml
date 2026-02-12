@@ -1,0 +1,20 @@
+[package]
+name = "codeflow"
+version = "0.1.0"
+edition = "2021"
+authors = ["CodeFlow Team"]
+description = "High-performance CLI tool for streamlined code workflow management"
+
+[dependencies]
+clap = { version = "4.0", features = ["derive"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1.0", features = ["full"] }
+git2 = "0.18"
+chrono = { version = "0.4", features = ["serde"] }
+colorful = "0.2"
+dirs = "5.0"
+
+[[bin]]
+name = "codeflow"
+path = "src/main.rs"
